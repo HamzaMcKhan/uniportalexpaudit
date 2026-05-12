@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Portal Experience Audit</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="page hero">
+    <div class="eyebrow">UX Case Study</div>
+    <h1>University Portal Experience Audit</h1>
+    <p class="intro">
+      A compact experience design review of a student portal journey, focused on reducing cognitive load, clarifying task priority, and improving confidence across login, dashboard, navigation, and student service access.
+    </p>
+
+    <div class="meta-grid" aria-label="Project summary">
+      <div class="meta-card"><span>Role lens</span><strong>Experience Designer</strong></div>
+      <div class="meta-card"><span>Methods</span><strong>UX audit, journey mapping</strong></div>
+      <div class="meta-card"><span>Focus</span><strong>Student digital experience</strong></div>
+      <div class="meta-card"><span>Output</span><strong>Design recommendations</strong></div>
+    </div>
+  </header>
+
+  <nav aria-label="Page sections">
+    <div class="nav-inner">
+      <a href="#login">Login</a>
+      <a href="#mobile-home">Mobile Home</a>
+      <a href="#quick-links">Quick Links</a>
+      <a href="#myhub">myHub</a>
+      <a href="#desktop">Desktop</a>
+      <a href="#new-look">New Look</a>
+      <a href="#principles">Principles</a>
+      <a href="#recommended-design">Recommended Design</a>
+    </div>
+  </nav>
+
+  <main class="page">
+    <section id="login" class="audit-section">
+      <div class="section-header">
+        <div>
+          <p class="section-number">01</p>
+          <h2>Login flow</h2>
+        </div>
+        <p class="section-summary">The entry point is visually polished, but the task competes with a large background image and separate username/password steps.</p>
+      </div>
+
+      <div class="case-card landscape">
+        <figure class="screenshot-frame">
+          <img src="assets/screenshots/login-username-page.jpeg" alt="Username entry screen for university portal login" />
+        </figure>
+        <article class="analysis">
+          <div class="tag">Entry experience</div>
+          <h3>Clear form. Heavy visual context.</h3>
+          <p>The central form is simple, but the surrounding visual treatment increases attention split before the user completes a basic task.</p>
+          <div class="points">
+            <div class="point"><div class="num">1</div><div><strong>Visual hierarchy</strong><span>The background image carries more visual weight than the sign-in task.</span></div></div>
+            <div class="point"><div class="num">2</div><div><strong>Task continuity</strong><span>Username and password appear as separate stages, increasing perceived effort.</span></div></div>
+            <div class="point"><div class="num">3</div><div><strong>Support access</strong><span>The help link is present but low-prominence for stressed users.</span></div></div>
+          </div>
+          <p class="recommendation">Simplify the visual field, group account help actions clearly, and make the login path feel faster for returning users.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="mobile-home" class="audit-section">
+      <div class="section-header">
+        <div>
+          <p class="section-number">02</p>
+          <h2>Mobile home</h2>
+        </div>
+        <p class="section-summary">The mobile landing page contains useful content, but several cards, banners, alerts, and CTAs compete at once.</p>
+      </div>
+
+      <div class="case-card portrait">
+        <figure class="screenshot-frame phone-frame">
+          <img src="assets/screenshots/landing-page-mobile.jpg" alt="Mobile home page showing student portal cards and calendar content" />
+        </figure>
+        <article class="analysis">
+          <div class="tag">Mobile experience</div>
+          <h3>High information density above the fold.</h3>
+          <p>Students arrive at a busy page where promotional, support, travel, alert, calendar, and chatbot elements all request attention.</p>
+          <div class="points">
+            <div class="point"><div class="num">1</div><div><strong>Competing priorities</strong><span>Multiple large banners appear before core student tasks.</span></div></div>
+            <div class="point"><div class="num">2</div><div><strong>CTA overload</strong><span>“What’s new”, “Find out more”, and “Learn more” compete without a clear task hierarchy.</span></div></div>
+            <div class="point"><div class="num">3</div><div><strong>System status</strong><span>The Canvas unavailable alert could be integrated into a clearer service-status pattern.</span></div></div>
+          </div>
+          <p class="recommendation">Move urgent student tasks and service status above promotional content, with one primary action zone.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="quick-links" class="audit-section">
+      <div class="section-header">
+        <div>
+          <p class="section-number">03</p>
+          <h2>Quick links and categories</h2>
+        </div>
+        <p class="section-summary">The portal provides strong coverage of services, but repeated circular icons and truncated labels increase scanning effort.</p>
+      </div>
+
+      <div class="case-card portrait">
+        <figure class="screenshot-frame phone-frame">
+          <img src="assets/screenshots/landing-page-icons-mobile.jpg" alt="Mobile quick links section with many circular icons" />
+        </figure>
+        <article class="analysis">
+          <div class="tag">Navigation</div>
+          <h3>Many options. Limited differentiation.</h3>
+          <p>The categories are logical, yet the repeated icon pattern makes it harder to identify the right action quickly.</p>
+          <div class="points">
+            <div class="point"><div class="num">1</div><div><strong>Scanning effort</strong><span>Users must interpret many similar icon buttons in sequence.</span></div></div>
+            <div class="point"><div class="num">2</div><div><strong>Label truncation</strong><span>Important labels such as program plans and enrolments are cut off.</span></div></div>
+            <div class="point"><div class="num">3</div><div><strong>Horizontal discovery</strong><span>Arrow-based carousels can hide available actions and reduce discoverability.</span></div></div>
+          </div>
+          <p class="recommendation">Introduce priority grouping, clearer text labels, and a task-first search/filter pattern for common student needs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="myhub" class="audit-section">
+      <div class="section-header">
+        <div>
+          <p class="section-number">04</p>
+          <h2>myHub dashboard</h2>
+        </div>
+        <p class="section-summary">The dashboard is simple, but it feels sparse and transactional, with limited guidance about what a student should do next.</p>
+      </div>
+
+      <div class="case-card landscape">
+        <figure class="screenshot-frame">
+          <img src="assets/screenshots/student-hub-page.jpeg" alt="Desktop myHub dashboard with large task tiles" />
+        </figure>
+        <article class="analysis">
+          <div class="tag">Task dashboard</div>
+          <h3>Simple layout. Weak guidance.</h3>
+          <p>The tile structure is easy to understand, but the page does not help users prioritise actions or understand context.</p>
+          <div class="points">
+            <div class="point"><div class="num">1</div><div><strong>Low contextual help</strong><span>Tiles show categories but not why or when to use them.</span></div></div>
+            <div class="point"><div class="num">2</div><div><strong>Uneven page balance</strong><span>The large empty area makes the interface feel unfinished or low-confidence.</span></div></div>
+            <div class="point"><div class="num">3</div><div><strong>Next-step clarity</strong><span>“No current tasks” is useful but could suggest common next actions.</span></div></div>
+          </div>
+          <p class="recommendation">Add task guidance, short descriptions, and contextual next steps under each major student action.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="desktop" class="audit-section">
+      <div class="section-header">
+        <div>
+          <p class="section-number">05</p>
+          <h2>Desktop landing page</h2>
+        </div>
+        <p class="section-summary">The desktop layout exposes many services quickly, but the density and mixed visual styles create a busy experience.</p>
+      </div>
+
+      <div class="case-card landscape">
+        <figure class="screenshot-frame">
+          <img src="assets/screenshots/landing-page.jpeg" alt="Desktop landing page with banners, quick links, calendar and service categories" />
+        </figure>
+        <article class="analysis">
+          <div class="tag">Desktop experience</div>
+          <h3>Useful content needs stronger hierarchy.</h3>
+          <p>The page contains relevant services, but there is no single calm focal point for the student’s most likely task.</p>
+          <div class="points">
+            <div class="point"><div class="num">1</div><div><strong>Above-fold clutter</strong><span>Promotional cards, quick links, alerts, calendar items, and icons all compete simultaneously.</span></div></div>
+            <div class="point"><div class="num">2</div><div><strong>Mixed visual language</strong><span>Illustration styles, icon weights, colours, and card treatments vary across modules.</span></div></div>
+            <div class="point"><div class="num">3</div><div><strong>Priority ambiguity</strong><span>Core actions are not visually separated from secondary information.</span></div></div>
+          </div>
+          <p class="recommendation">Create a calmer dashboard hierarchy: urgent alerts, top tasks, service search, then secondary announcements.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="new-look" class="audit-section">
+      <div class="section-header">
+        <div>
+          <p class="section-number">06</p>
+          <h2>New look transition</h2>
+        </div>
+        <p class="section-summary">The new-look screen suggests an active redesign, making this a useful moment to consider migration messaging and trust.</p>
+      </div>
+
+      <div class="case-card landscape">
+        <figure class="screenshot-frame">
+          <img src="assets/screenshots/new-look-landing-page.jpeg" alt="New look landing page showing transition message and switch back button" />
+        </figure>
+        <article class="analysis">
+          <div class="tag">Change management</div>
+          <h3>Redesigns need user confidence.</h3>
+          <p>The transition message is friendly, but the blank surrounding space and “not quite ready” language may reduce confidence.</p>
+          <div class="points">
+            <div class="point"><div class="num">1</div><div><strong>Status clarity</strong><span>Users need to know what is available, what is missing, and what will happen next.</span></div></div>
+            <div class="point"><div class="num">2</div><div><strong>Trust</strong><span>Large empty states can feel broken unless the system explains the transition clearly.</span></div></div>
+            <div class="point"><div class="num">3</div><div><strong>Feedback loop</strong><span>A redesign preview should invite feedback from students and staff.</span></div></div>
+          </div>
+          <p class="recommendation">Add release notes, feedback capture, expected rollout timing, and a concise comparison of what has changed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="principles" class="audit-section compact-section">
+      <div class="section-header">
+        <div>
+          <p class="section-number">07</p>
+          <h2>Design principles</h2>
+        </div>
+        <p class="section-summary">A minimalist visual system should not remove accessibility. It should make important actions easier to find, understand, and complete.</p>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <h3>Reduce cognitive load</h3>
+          <p>Prioritise urgent alerts, current tasks, and common student actions before promotional content.</p>
+        </div>
+        <div class="summary-card">
+          <h3>Use consistent patterns</h3>
+          <p>Standardise icon style, card behaviour, button hierarchy, label length, and service-status messaging.</p>
+        </div>
+        <div class="summary-card">
+          <h3>Design for confidence</h3>
+          <p>Show where users are, what matters now, what action to take, and what happens after they click.</p>
+        </div>
+      </div>
+    </section>
+
+       <section id="recommended-design" class="audit-section">
+     <div class="section-header">
+       <div>
+         <p class="section-number">08</p>
+         <h2>Recommended design direction</h2>
+       </div>
+   
+       <p class="section-summary">
+         These recommendations aim to reduce cognitive load, improve consistency, and help students complete important tasks faster with less confusion and scanning effort.
+       </p>
+     </div>
+   
+     <div class="recommended-image-wrapper">
+       <img
+         src="assets/recommended-design-mockup.png"
+         alt="Recommended redesigned university portal concepts"
+         class="recommended-image"
+       />
+     </div>
+   
+     <div class="recommendation-text-block">
+      <div class="points">
+        <ul>
+          <li>The proposed direction focuses on calmer visual hierarchy, clearer task prioritisation, simplified navigation, and a more consistent component system across desktop and mobile experiences.</li>
+          <li>Rather than maximising the number of visible services at once, the suggested design aims to help students understand what matters now, what action to take next, and where important information can be found quickly.</li>
+          <li>These concepts are exploratory only. Any production redesign should include direct student feedback, accessibility validation, usability testing, and ongoing experience discovery with both staff and students.</li>
+        </ul>
+      </div>
+     </div>
+   </section>
+  </main>
+
+  <footer class="page">
+    <p><strong>Note:</strong> This is an independent UX audit for portfolio demonstration as part of a job application expression of interest. All screenshots and analysed content remain property of their respective owners. No confidential or personal information is included. </p>
+  </footer>
+</body>
+</html>
